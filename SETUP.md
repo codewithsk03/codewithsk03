@@ -8,12 +8,10 @@ Everything in this repository is **100% auto-updating** (every 6 hours via GitHu
 3. Keep it **Public**, do **not** initialize with README/gitignore, and click **Create repository**.
 
 ## 2. Push This Folder to GitHub
-Run these commands inside `C:\Users\shubh\.gemini\antigravity\scratch\codewithsk03`:
+Run these commands inside `D:\my-github`:
 
 ```powershell
-git init -b main
-git add .
-git commit -m "feat: initialize auto-updating Neo-Brutalist profile"
+cd D:\my-github
 git remote add origin https://github.com/codewithsk03/codewithsk03.git
 git push -u origin main
 ```
