@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T08:08:24.450Z",
+  "generatedAt": "2026-12-31T19:38:04.111Z",
   "config": {
     "username": "codewithsk03",
     "displayName": "Shubham Kumar",
@@ -86,24 +86,24 @@
     "avatarUrl": "https://avatars.githubusercontent.com/u/177342164?v=4",
     "followers": 4,
     "following": 7,
-    "publicRepos": 16,
-    "ownPublicRepos": 15,
-    "totalContributions1Y": 952,
-    "activeStreak": 39,
-    "bestStreak": 39,
-    "dsMlShare": 70.9,
+    "publicRepos": 17,
+    "ownPublicRepos": 16,
+    "totalContributions1Y": 961,
+    "activeStreak": 40,
+    "bestStreak": 40,
+    "dsMlShare": 69.7,
     "peakDay30": {
       "date": "2026-12-24",
       "count": 105,
       "label": "12-24"
     },
     "totalStars": 1,
-    "reposCreatedThisYear": 13,
+    "reposCreatedThisYear": 14,
     "activeYear": 2026,
     "activeMonthName": "DECEMBER 2026",
     "peakMonth": {
       "label": "DEC",
-      "count": 590
+      "count": 599
     },
     "last30Days": [
       {
@@ -253,8 +253,8 @@
       },
       {
         "date": "2026-12-31",
-        "count": 0,
-        "level": 0
+        "count": 9,
+        "level": 1
       }
     ],
     "calendarDays": [
@@ -2100,8 +2100,8 @@
       },
       {
         "date": "2026-12-31",
-        "count": 0,
-        "level": 0
+        "count": 9,
+        "level": 1
       }
     ],
     "commitsByDow": [
@@ -2119,7 +2119,7 @@
       },
       {
         "label": "THU",
-        "count": 184
+        "count": 193
       },
       {
         "label": "FRI",
@@ -2158,7 +2158,7 @@
       {
         "label": "MAY",
         "count": 99,
-        "pct": 10.4
+        "pct": 10.3
       },
       {
         "label": "JUN",
@@ -2188,68 +2188,73 @@
       {
         "label": "NOV",
         "count": 133,
-        "pct": 14
+        "pct": 13.8
       },
       {
         "label": "DEC",
-        "count": 590,
-        "pct": 62
+        "count": 599,
+        "pct": 62.3
       }
     ],
     "languageMix": [
       {
         "name": "Jupyter Notebook",
         "bytes": 3565925,
-        "pct": 50.5
+        "pct": 49.7
       },
       {
         "name": "Python",
         "bytes": 1436208,
-        "pct": 20.4
+        "pct": 20
       },
       {
         "name": "C++",
         "bytes": 1072995,
-        "pct": 15.2
+        "pct": 15
       },
       {
         "name": "JavaScript",
-        "bytes": 321388,
-        "pct": 4.6
+        "bytes": 436181,
+        "pct": 6.1
       },
       {
         "name": "TypeScript",
         "bytes": 304855,
-        "pct": 4.3
+        "pct": 4.2
       }
     ],
     "thisMonthSkills": [
       {
         "name": "DSA",
         "count": 249,
-        "pct": 50.8
+        "pct": 50.3
       },
       {
         "name": "JavaScript",
-        "count": 226,
+        "count": 228,
         "pct": 46.1
       },
       {
         "name": "C++",
         "count": 15,
-        "pct": 3.1
+        "pct": 3
+      },
+      {
+        "name": "ML",
+        "count": 3,
+        "pct": 0.6
       }
     ],
     "last6MonthsSkills": [
       {
         "name": "DSA",
-        "count": 427,
-        "pct": 63.7
+        "count": 424,
+        "pct": 62.2
       },
       {
         "name": "JavaScript",
-        "count": 226,
-        "pct": 33.7
+        "count": 228,
+        "pct": 33.4
       },
       {
         "name": "C++",
@@ -2258,8 +2263,13 @@
       },
       {
         "name": "ML",
-        "count": 2,
-        "pct": 0.3
+        "count": 9,
+        "pct": 1.3
+      },
+      {
+        "name": "Python",
+        "count": 6,
+        "pct": 0.9
       }
     ],
     "skillRadar": [
@@ -2277,7 +2287,7 @@
       },
       {
         "label": "APIs / WEB",
-        "value": 0.88
+        "value": 0.9
       },
       {
         "label": "C++ / DSA",
@@ -2667,16 +2677,16 @@
     },
     "activityMix": {
       "commits": {
-        "count": 947,
-        "pct": 99.5
+        "count": 668,
+        "pct": 99.3
       },
       "issues": {
         "count": 3,
-        "pct": 0.3
+        "pct": 0.4
       },
       "pullRequests": {
         "count": 2,
-        "pct": 0.2
+        "pct": 0.3
       },
       "codeReviews": {
         "count": 0,
@@ -2730,7 +2740,7 @@
     "acSubmissions": 191,
     "totalSubmissions": 202,
     "acceptanceRate": 94.6,
-    "ranking": 1285555,
+    "ranking": 1277648,
     "streak": 23,
     "activeDays": 46,
     "contestsAttended": 0,
