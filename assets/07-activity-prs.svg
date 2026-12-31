@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="342" viewBox="0 0 920 342" role="img">
+  <style>
+    text { font-variant-numeric: tabular-nums; }
+    
+  </style>
+  
+    <rect width="920" height="342" fill="#FFD400"/>
+    
+    <text x="24" y="36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="900" fill="#0A0A0A" letter-spacing="0.4">06 / ACTIVITY OVERVIEW &amp; PULL REQUESTS</text>
+    <line x1="24" y1="48" x2="896" y2="48" stroke="#0A0A0A" stroke-width="3"/>
+  
+    <rect x="29" y="69" width="426" height="256" rx="0" fill="#0A0A0A"/><rect x="24" y="64" width="426" height="256" rx="0" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3"/><text x="42" y="92" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="12.5" font-weight="900" fill="#0A0A0A">ACTIVITY MIX</text><polygon points="237,170 275,208 237,246 199,208" fill="none" stroke="#CBD5E1" stroke-width="1.2"/><polygon points="237,132 313,208 237,284 161,208" fill="none" stroke="#CBD5E1" stroke-width="1.2"/><line x1="237" y1="132" x2="237" y2="284" stroke="#0A0A0A" stroke-width="1.6"/><line x1="161" y1="208" x2="313" y2="208" stroke="#0A0A0A" stroke-width="1.6"/><polygon points="237,208 244.6,208 237,215.6 161.38,208" fill="#60A5FA" fill-opacity="0.35" stroke="#2563EB" stroke-width="3"/><line x1="237" y1="208" x2="161.38" y2="208" stroke="#2563EB" stroke-width="4"/><circle cx="161.38" cy="208" r="5.5" fill="#60A5FA" stroke="#0A0A0A" stroke-width="2"/><circle cx="244.6" cy="208" r="5.5" fill="#FF9F1C" stroke="#0A0A0A" stroke-width="2"/><circle cx="237" cy="215.6" r="5.5" fill="#FF77A8" stroke="#0A0A0A" stroke-width="2"/><circle cx="237" cy="208" r="5.5" fill="#2DD4BF" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="237" y="112" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">CODE REVIEW</text>
+    <text x="237" y="125" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="800" fill="#64748B">0.0% (0)</text>
+
+    <text x="147" y="204" text-anchor="end" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">COMMITS</text>
+    <text x="147" y="219" text-anchor="end" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#2563EB">99.5% (947)</text>
+
+    <text x="327" y="204" text-anchor="start" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">ISSUES</text>
+    <text x="327" y="219" text-anchor="start" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#EA580C">0.3% (3)</text>
+
+    <text x="237" y="302" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">PULL REQUESTS</text>
+    <text x="237" y="316" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="800" fill="#E11D48">0.2% (2)</text>
+  
+    <rect x="475" y="69" width="426" height="256" rx="0" fill="#0A0A0A"/><rect x="470" y="64" width="426" height="256" rx="0" fill="#0B0B0B" stroke="#0A0A0A" stroke-width="3"/><text x="488" y="92" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="12.5" font-weight="900" fill="#FFD400">PULL REQUESTS BREAKDOWN</text>
+      <rect x="488" y="108" width="88" height="62" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="2"/>
+      <text x="532" y="126" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="900" fill="#0A0A0A">TOTAL PRs</text>
+      <text x="532" y="157" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="900" fill="#0A0A0A">2</text>
+    
+      <rect x="588" y="108" width="88" height="62" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+      <text x="632" y="126" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="900" fill="#0A0A0A">MERGED</text>
+      <text x="632" y="157" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="900" fill="#0A0A0A">1</text>
+    
+      <rect x="688" y="108" width="88" height="62" fill="#2DD4BF" stroke="#0A0A0A" stroke-width="2"/>
+      <text x="732" y="126" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="900" fill="#0A0A0A">OPEN</text>
+      <text x="732" y="157" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="900" fill="#0A0A0A">0</text>
+    
+      <rect x="788" y="108" width="88" height="62" fill="#FF77A8" stroke="#0A0A0A" stroke-width="2"/>
+      <text x="832" y="126" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="900" fill="#0A0A0A">CLOSED</text>
+      <text x="832" y="157" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="900" fill="#0A0A0A">1</text>
+    
+    <rect x="488" y="182" width="195" height="20" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/>
+    <rect x="683" y="182" width="195" height="20" fill="#FF77A8" stroke="#0A0A0A" stroke-width="2"/>
+    <text x="585.5" y="196" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="900" fill="#0A0A0A">MERGED 50%</text>
+    <text x="780.5" y="196" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="900" fill="#0A0A0A">CLOSED 50%</text>
+  
+      <rect x="488" y="218" width="8" height="8" fill="#60A5FA"/>
+      <text x="502" y="226" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#E2E8F0">COMMITS (1Y)</text>
+      <rect x="618" y="216" width="148" height="12" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+      <rect x="618" y="216" width="147" height="12" fill="#60A5FA"/>
+      <text x="878" y="226" text-anchor="end" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#FFFFFF">947 (99.5%)</text>
+    
+      <rect x="488" y="239" width="8" height="8" fill="#FF9F1C"/>
+      <text x="502" y="247" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#E2E8F0">ISSUES (1Y)</text>
+      <rect x="618" y="237" width="148" height="12" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+      <rect x="618" y="237" width="4" height="12" fill="#FF9F1C"/>
+      <text x="878" y="247" text-anchor="end" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#FFFFFF">3 (0.3%)</text>
+    
+      <rect x="488" y="260" width="8" height="8" fill="#FF77A8"/>
+      <text x="502" y="268" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#E2E8F0">PRs OPENED (1Y)</text>
+      <rect x="618" y="258" width="148" height="12" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+      <rect x="618" y="258" width="4" height="12" fill="#FF77A8"/>
+      <text x="878" y="268" text-anchor="end" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#FFFFFF">2 (0.2%)</text>
+    
+      <rect x="488" y="281" width="8" height="8" fill="#2DD4BF"/>
+      <text x="502" y="289" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#E2E8F0">CODE REVIEWS (1Y)</text>
+      <rect x="618" y="279" width="148" height="12" fill="#1E293B" stroke="#475569" stroke-width="1"/>
+      
+      <text x="878" y="289" text-anchor="end" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#FFFFFF">0 (0.0%)</text>
+    
+    <text x="618" y="312" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#94A3B8">0%</text>
+    <text x="692" y="312" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#94A3B8">50%</text>
+    <text x="766" y="312" text-anchor="end" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#94A3B8">100%</text>
+  
+  
+</svg>

@@ -1,0 +1,662 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="534" viewBox="0 0 920 534" role="img">
+  <style>
+    text { font-variant-numeric: tabular-nums; }
+    @keyframes nbSnake5 {
+  0.00% { transform: translate(268px, 202px); }
+  1.02% { transform: translate(268px, 186px); }
+  2.04% { transform: translate(268px, 170px); }
+  3.06% { transform: translate(268px, 154px); }
+  4.08% { transform: translate(268px, 138px); }
+  5.10% { transform: translate(268px, 122px); }
+  6.12% { transform: translate(284px, 122px); }
+  7.14% { transform: translate(300px, 122px); }
+  8.16% { transform: translate(316px, 122px); }
+  9.18% { transform: translate(332px, 122px); }
+  10.20% { transform: translate(348px, 122px); }
+  11.22% { transform: translate(364px, 122px); }
+  12.24% { transform: translate(380px, 122px); }
+  13.27% { transform: translate(396px, 122px); }
+  14.29% { transform: translate(412px, 122px); }
+  15.31% { transform: translate(428px, 122px); }
+  16.33% { transform: translate(444px, 122px); }
+  17.35% { transform: translate(444px, 138px); }
+  18.37% { transform: translate(444px, 154px); }
+  19.39% { transform: translate(444px, 170px); }
+  20.41% { transform: translate(444px, 186px); }
+  21.43% { transform: translate(460px, 186px); }
+  22.45% { transform: translate(476px, 186px); }
+  23.47% { transform: translate(492px, 186px); }
+  24.49% { transform: translate(508px, 186px); }
+  25.51% { transform: translate(524px, 186px); }
+  26.53% { transform: translate(540px, 186px); }
+  27.55% { transform: translate(556px, 186px); }
+  28.57% { transform: translate(556px, 170px); }
+  29.59% { transform: translate(556px, 154px); }
+  30.61% { transform: translate(556px, 138px); }
+  31.63% { transform: translate(572px, 138px); }
+  32.65% { transform: translate(588px, 138px); }
+  33.67% { transform: translate(604px, 138px); }
+  34.69% { transform: translate(620px, 138px); }
+  35.71% { transform: translate(636px, 138px); }
+  36.73% { transform: translate(652px, 138px); }
+  37.76% { transform: translate(668px, 138px); }
+  38.78% { transform: translate(684px, 138px); }
+  39.80% { transform: translate(700px, 138px); }
+  40.82% { transform: translate(716px, 138px); }
+  41.84% { transform: translate(732px, 138px); }
+  42.86% { transform: translate(748px, 138px); }
+  43.88% { transform: translate(748px, 122px); }
+  44.90% { transform: translate(748px, 106px); }
+  45.92% { transform: translate(764px, 106px); }
+  46.94% { transform: translate(780px, 106px); }
+  47.96% { transform: translate(796px, 106px); }
+  48.98% { transform: translate(812px, 106px); }
+  50.00% { transform: translate(828px, 106px); }
+  51.02% { transform: translate(844px, 106px); }
+  52.04% { transform: translate(860px, 106px); }
+  53.06% { transform: translate(860px, 122px); }
+  54.08% { transform: translate(860px, 138px); }
+  55.10% { transform: translate(860px, 154px); }
+  56.12% { transform: translate(844px, 154px); }
+  57.14% { transform: translate(828px, 154px); }
+  58.16% { transform: translate(812px, 154px); }
+  59.18% { transform: translate(796px, 154px); }
+  60.20% { transform: translate(796px, 170px); }
+  61.22% { transform: translate(796px, 186px); }
+  62.24% { transform: translate(796px, 202px); }
+  63.27% { transform: translate(780px, 202px); }
+  64.29% { transform: translate(764px, 202px); }
+  65.31% { transform: translate(748px, 202px); }
+  66.33% { transform: translate(732px, 202px); }
+  67.35% { transform: translate(716px, 202px); }
+  68.37% { transform: translate(700px, 202px); }
+  69.39% { transform: translate(684px, 202px); }
+  70.41% { transform: translate(668px, 202px); }
+  71.43% { transform: translate(652px, 202px); }
+  72.45% { transform: translate(636px, 202px); }
+  73.47% { transform: translate(620px, 202px); }
+  74.49% { transform: translate(620px, 186px); }
+  75.51% { transform: translate(620px, 170px); }
+  76.53% { transform: translate(604px, 170px); }
+  77.55% { transform: translate(588px, 170px); }
+  78.57% { transform: translate(572px, 170px); }
+  79.59% { transform: translate(556px, 170px); }
+  80.61% { transform: translate(540px, 170px); }
+  81.63% { transform: translate(524px, 170px); }
+  82.65% { transform: translate(508px, 170px); }
+  83.67% { transform: translate(492px, 170px); }
+  84.69% { transform: translate(476px, 170px); }
+  85.71% { transform: translate(460px, 170px); }
+  86.73% { transform: translate(444px, 170px); }
+  87.76% { transform: translate(428px, 170px); }
+  88.78% { transform: translate(412px, 170px); }
+  89.80% { transform: translate(396px, 170px); }
+  90.82% { transform: translate(380px, 170px); }
+  91.84% { transform: translate(364px, 170px); }
+  92.86% { transform: translate(364px, 186px); }
+  93.88% { transform: translate(364px, 202px); }
+  94.90% { transform: translate(348px, 202px); }
+  95.92% { transform: translate(332px, 202px); }
+  96.94% { transform: translate(316px, 202px); }
+  97.96% { transform: translate(300px, 202px); }
+  98.98% { transform: translate(284px, 202px); }
+  100.00% { transform: translate(268px, 202px); }
+}
+.snake-seg-5 { animation: nbSnake5 16s linear infinite; }
+@keyframes nbSnake4 {
+  0.00% { transform: translate(268px, 186px); }
+  1.02% { transform: translate(268px, 170px); }
+  2.04% { transform: translate(268px, 154px); }
+  3.06% { transform: translate(268px, 138px); }
+  4.08% { transform: translate(268px, 122px); }
+  5.10% { transform: translate(284px, 122px); }
+  6.12% { transform: translate(300px, 122px); }
+  7.14% { transform: translate(316px, 122px); }
+  8.16% { transform: translate(332px, 122px); }
+  9.18% { transform: translate(348px, 122px); }
+  10.20% { transform: translate(364px, 122px); }
+  11.22% { transform: translate(380px, 122px); }
+  12.24% { transform: translate(396px, 122px); }
+  13.27% { transform: translate(412px, 122px); }
+  14.29% { transform: translate(428px, 122px); }
+  15.31% { transform: translate(444px, 122px); }
+  16.33% { transform: translate(444px, 138px); }
+  17.35% { transform: translate(444px, 154px); }
+  18.37% { transform: translate(444px, 170px); }
+  19.39% { transform: translate(444px, 186px); }
+  20.41% { transform: translate(460px, 186px); }
+  21.43% { transform: translate(476px, 186px); }
+  22.45% { transform: translate(492px, 186px); }
+  23.47% { transform: translate(508px, 186px); }
+  24.49% { transform: translate(524px, 186px); }
+  25.51% { transform: translate(540px, 186px); }
+  26.53% { transform: translate(556px, 186px); }
+  27.55% { transform: translate(556px, 170px); }
+  28.57% { transform: translate(556px, 154px); }
+  29.59% { transform: translate(556px, 138px); }
+  30.61% { transform: translate(572px, 138px); }
+  31.63% { transform: translate(588px, 138px); }
+  32.65% { transform: translate(604px, 138px); }
+  33.67% { transform: translate(620px, 138px); }
+  34.69% { transform: translate(636px, 138px); }
+  35.71% { transform: translate(652px, 138px); }
+  36.73% { transform: translate(668px, 138px); }
+  37.76% { transform: translate(684px, 138px); }
+  38.78% { transform: translate(700px, 138px); }
+  39.80% { transform: translate(716px, 138px); }
+  40.82% { transform: translate(732px, 138px); }
+  41.84% { transform: translate(748px, 138px); }
+  42.86% { transform: translate(748px, 122px); }
+  43.88% { transform: translate(748px, 106px); }
+  44.90% { transform: translate(764px, 106px); }
+  45.92% { transform: translate(780px, 106px); }
+  46.94% { transform: translate(796px, 106px); }
+  47.96% { transform: translate(812px, 106px); }
+  48.98% { transform: translate(828px, 106px); }
+  50.00% { transform: translate(844px, 106px); }
+  51.02% { transform: translate(860px, 106px); }
+  52.04% { transform: translate(860px, 122px); }
+  53.06% { transform: translate(860px, 138px); }
+  54.08% { transform: translate(860px, 154px); }
+  55.10% { transform: translate(844px, 154px); }
+  56.12% { transform: translate(828px, 154px); }
+  57.14% { transform: translate(812px, 154px); }
+  58.16% { transform: translate(796px, 154px); }
+  59.18% { transform: translate(796px, 170px); }
+  60.20% { transform: translate(796px, 186px); }
+  61.22% { transform: translate(796px, 202px); }
+  62.24% { transform: translate(780px, 202px); }
+  63.27% { transform: translate(764px, 202px); }
+  64.29% { transform: translate(748px, 202px); }
+  65.31% { transform: translate(732px, 202px); }
+  66.33% { transform: translate(716px, 202px); }
+  67.35% { transform: translate(700px, 202px); }
+  68.37% { transform: translate(684px, 202px); }
+  69.39% { transform: translate(668px, 202px); }
+  70.41% { transform: translate(652px, 202px); }
+  71.43% { transform: translate(636px, 202px); }
+  72.45% { transform: translate(620px, 202px); }
+  73.47% { transform: translate(620px, 186px); }
+  74.49% { transform: translate(620px, 170px); }
+  75.51% { transform: translate(604px, 170px); }
+  76.53% { transform: translate(588px, 170px); }
+  77.55% { transform: translate(572px, 170px); }
+  78.57% { transform: translate(556px, 170px); }
+  79.59% { transform: translate(540px, 170px); }
+  80.61% { transform: translate(524px, 170px); }
+  81.63% { transform: translate(508px, 170px); }
+  82.65% { transform: translate(492px, 170px); }
+  83.67% { transform: translate(476px, 170px); }
+  84.69% { transform: translate(460px, 170px); }
+  85.71% { transform: translate(444px, 170px); }
+  86.73% { transform: translate(428px, 170px); }
+  87.76% { transform: translate(412px, 170px); }
+  88.78% { transform: translate(396px, 170px); }
+  89.80% { transform: translate(380px, 170px); }
+  90.82% { transform: translate(364px, 170px); }
+  91.84% { transform: translate(364px, 186px); }
+  92.86% { transform: translate(364px, 202px); }
+  93.88% { transform: translate(348px, 202px); }
+  94.90% { transform: translate(332px, 202px); }
+  95.92% { transform: translate(316px, 202px); }
+  96.94% { transform: translate(300px, 202px); }
+  97.96% { transform: translate(284px, 202px); }
+  98.98% { transform: translate(268px, 202px); }
+  100.00% { transform: translate(268px, 186px); }
+}
+.snake-seg-4 { animation: nbSnake4 16s linear infinite; }
+@keyframes nbSnake3 {
+  0.00% { transform: translate(268px, 170px); }
+  1.02% { transform: translate(268px, 154px); }
+  2.04% { transform: translate(268px, 138px); }
+  3.06% { transform: translate(268px, 122px); }
+  4.08% { transform: translate(284px, 122px); }
+  5.10% { transform: translate(300px, 122px); }
+  6.12% { transform: translate(316px, 122px); }
+  7.14% { transform: translate(332px, 122px); }
+  8.16% { transform: translate(348px, 122px); }
+  9.18% { transform: translate(364px, 122px); }
+  10.20% { transform: translate(380px, 122px); }
+  11.22% { transform: translate(396px, 122px); }
+  12.24% { transform: translate(412px, 122px); }
+  13.27% { transform: translate(428px, 122px); }
+  14.29% { transform: translate(444px, 122px); }
+  15.31% { transform: translate(444px, 138px); }
+  16.33% { transform: translate(444px, 154px); }
+  17.35% { transform: translate(444px, 170px); }
+  18.37% { transform: translate(444px, 186px); }
+  19.39% { transform: translate(460px, 186px); }
+  20.41% { transform: translate(476px, 186px); }
+  21.43% { transform: translate(492px, 186px); }
+  22.45% { transform: translate(508px, 186px); }
+  23.47% { transform: translate(524px, 186px); }
+  24.49% { transform: translate(540px, 186px); }
+  25.51% { transform: translate(556px, 186px); }
+  26.53% { transform: translate(556px, 170px); }
+  27.55% { transform: translate(556px, 154px); }
+  28.57% { transform: translate(556px, 138px); }
+  29.59% { transform: translate(572px, 138px); }
+  30.61% { transform: translate(588px, 138px); }
+  31.63% { transform: translate(604px, 138px); }
+  32.65% { transform: translate(620px, 138px); }
+  33.67% { transform: translate(636px, 138px); }
+  34.69% { transform: translate(652px, 138px); }
+  35.71% { transform: translate(668px, 138px); }
+  36.73% { transform: translate(684px, 138px); }
+  37.76% { transform: translate(700px, 138px); }
+  38.78% { transform: translate(716px, 138px); }
+  39.80% { transform: translate(732px, 138px); }
+  40.82% { transform: translate(748px, 138px); }
+  41.84% { transform: translate(748px, 122px); }
+  42.86% { transform: translate(748px, 106px); }
+  43.88% { transform: translate(764px, 106px); }
+  44.90% { transform: translate(780px, 106px); }
+  45.92% { transform: translate(796px, 106px); }
+  46.94% { transform: translate(812px, 106px); }
+  47.96% { transform: translate(828px, 106px); }
+  48.98% { transform: translate(844px, 106px); }
+  50.00% { transform: translate(860px, 106px); }
+  51.02% { transform: translate(860px, 122px); }
+  52.04% { transform: translate(860px, 138px); }
+  53.06% { transform: translate(860px, 154px); }
+  54.08% { transform: translate(844px, 154px); }
+  55.10% { transform: translate(828px, 154px); }
+  56.12% { transform: translate(812px, 154px); }
+  57.14% { transform: translate(796px, 154px); }
+  58.16% { transform: translate(796px, 170px); }
+  59.18% { transform: translate(796px, 186px); }
+  60.20% { transform: translate(796px, 202px); }
+  61.22% { transform: translate(780px, 202px); }
+  62.24% { transform: translate(764px, 202px); }
+  63.27% { transform: translate(748px, 202px); }
+  64.29% { transform: translate(732px, 202px); }
+  65.31% { transform: translate(716px, 202px); }
+  66.33% { transform: translate(700px, 202px); }
+  67.35% { transform: translate(684px, 202px); }
+  68.37% { transform: translate(668px, 202px); }
+  69.39% { transform: translate(652px, 202px); }
+  70.41% { transform: translate(636px, 202px); }
+  71.43% { transform: translate(620px, 202px); }
+  72.45% { transform: translate(620px, 186px); }
+  73.47% { transform: translate(620px, 170px); }
+  74.49% { transform: translate(604px, 170px); }
+  75.51% { transform: translate(588px, 170px); }
+  76.53% { transform: translate(572px, 170px); }
+  77.55% { transform: translate(556px, 170px); }
+  78.57% { transform: translate(540px, 170px); }
+  79.59% { transform: translate(524px, 170px); }
+  80.61% { transform: translate(508px, 170px); }
+  81.63% { transform: translate(492px, 170px); }
+  82.65% { transform: translate(476px, 170px); }
+  83.67% { transform: translate(460px, 170px); }
+  84.69% { transform: translate(444px, 170px); }
+  85.71% { transform: translate(428px, 170px); }
+  86.73% { transform: translate(412px, 170px); }
+  87.76% { transform: translate(396px, 170px); }
+  88.78% { transform: translate(380px, 170px); }
+  89.80% { transform: translate(364px, 170px); }
+  90.82% { transform: translate(364px, 186px); }
+  91.84% { transform: translate(364px, 202px); }
+  92.86% { transform: translate(348px, 202px); }
+  93.88% { transform: translate(332px, 202px); }
+  94.90% { transform: translate(316px, 202px); }
+  95.92% { transform: translate(300px, 202px); }
+  96.94% { transform: translate(284px, 202px); }
+  97.96% { transform: translate(268px, 202px); }
+  98.98% { transform: translate(268px, 186px); }
+  100.00% { transform: translate(268px, 170px); }
+}
+.snake-seg-3 { animation: nbSnake3 16s linear infinite; }
+@keyframes nbSnake2 {
+  0.00% { transform: translate(268px, 154px); }
+  1.02% { transform: translate(268px, 138px); }
+  2.04% { transform: translate(268px, 122px); }
+  3.06% { transform: translate(284px, 122px); }
+  4.08% { transform: translate(300px, 122px); }
+  5.10% { transform: translate(316px, 122px); }
+  6.12% { transform: translate(332px, 122px); }
+  7.14% { transform: translate(348px, 122px); }
+  8.16% { transform: translate(364px, 122px); }
+  9.18% { transform: translate(380px, 122px); }
+  10.20% { transform: translate(396px, 122px); }
+  11.22% { transform: translate(412px, 122px); }
+  12.24% { transform: translate(428px, 122px); }
+  13.27% { transform: translate(444px, 122px); }
+  14.29% { transform: translate(444px, 138px); }
+  15.31% { transform: translate(444px, 154px); }
+  16.33% { transform: translate(444px, 170px); }
+  17.35% { transform: translate(444px, 186px); }
+  18.37% { transform: translate(460px, 186px); }
+  19.39% { transform: translate(476px, 186px); }
+  20.41% { transform: translate(492px, 186px); }
+  21.43% { transform: translate(508px, 186px); }
+  22.45% { transform: translate(524px, 186px); }
+  23.47% { transform: translate(540px, 186px); }
+  24.49% { transform: translate(556px, 186px); }
+  25.51% { transform: translate(556px, 170px); }
+  26.53% { transform: translate(556px, 154px); }
+  27.55% { transform: translate(556px, 138px); }
+  28.57% { transform: translate(572px, 138px); }
+  29.59% { transform: translate(588px, 138px); }
+  30.61% { transform: translate(604px, 138px); }
+  31.63% { transform: translate(620px, 138px); }
+  32.65% { transform: translate(636px, 138px); }
+  33.67% { transform: translate(652px, 138px); }
+  34.69% { transform: translate(668px, 138px); }
+  35.71% { transform: translate(684px, 138px); }
+  36.73% { transform: translate(700px, 138px); }
+  37.76% { transform: translate(716px, 138px); }
+  38.78% { transform: translate(732px, 138px); }
+  39.80% { transform: translate(748px, 138px); }
+  40.82% { transform: translate(748px, 122px); }
+  41.84% { transform: translate(748px, 106px); }
+  42.86% { transform: translate(764px, 106px); }
+  43.88% { transform: translate(780px, 106px); }
+  44.90% { transform: translate(796px, 106px); }
+  45.92% { transform: translate(812px, 106px); }
+  46.94% { transform: translate(828px, 106px); }
+  47.96% { transform: translate(844px, 106px); }
+  48.98% { transform: translate(860px, 106px); }
+  50.00% { transform: translate(860px, 122px); }
+  51.02% { transform: translate(860px, 138px); }
+  52.04% { transform: translate(860px, 154px); }
+  53.06% { transform: translate(844px, 154px); }
+  54.08% { transform: translate(828px, 154px); }
+  55.10% { transform: translate(812px, 154px); }
+  56.12% { transform: translate(796px, 154px); }
+  57.14% { transform: translate(796px, 170px); }
+  58.16% { transform: translate(796px, 186px); }
+  59.18% { transform: translate(796px, 202px); }
+  60.20% { transform: translate(780px, 202px); }
+  61.22% { transform: translate(764px, 202px); }
+  62.24% { transform: translate(748px, 202px); }
+  63.27% { transform: translate(732px, 202px); }
+  64.29% { transform: translate(716px, 202px); }
+  65.31% { transform: translate(700px, 202px); }
+  66.33% { transform: translate(684px, 202px); }
+  67.35% { transform: translate(668px, 202px); }
+  68.37% { transform: translate(652px, 202px); }
+  69.39% { transform: translate(636px, 202px); }
+  70.41% { transform: translate(620px, 202px); }
+  71.43% { transform: translate(620px, 186px); }
+  72.45% { transform: translate(620px, 170px); }
+  73.47% { transform: translate(604px, 170px); }
+  74.49% { transform: translate(588px, 170px); }
+  75.51% { transform: translate(572px, 170px); }
+  76.53% { transform: translate(556px, 170px); }
+  77.55% { transform: translate(540px, 170px); }
+  78.57% { transform: translate(524px, 170px); }
+  79.59% { transform: translate(508px, 170px); }
+  80.61% { transform: translate(492px, 170px); }
+  81.63% { transform: translate(476px, 170px); }
+  82.65% { transform: translate(460px, 170px); }
+  83.67% { transform: translate(444px, 170px); }
+  84.69% { transform: translate(428px, 170px); }
+  85.71% { transform: translate(412px, 170px); }
+  86.73% { transform: translate(396px, 170px); }
+  87.76% { transform: translate(380px, 170px); }
+  88.78% { transform: translate(364px, 170px); }
+  89.80% { transform: translate(364px, 186px); }
+  90.82% { transform: translate(364px, 202px); }
+  91.84% { transform: translate(348px, 202px); }
+  92.86% { transform: translate(332px, 202px); }
+  93.88% { transform: translate(316px, 202px); }
+  94.90% { transform: translate(300px, 202px); }
+  95.92% { transform: translate(284px, 202px); }
+  96.94% { transform: translate(268px, 202px); }
+  97.96% { transform: translate(268px, 186px); }
+  98.98% { transform: translate(268px, 170px); }
+  100.00% { transform: translate(268px, 154px); }
+}
+.snake-seg-2 { animation: nbSnake2 16s linear infinite; }
+@keyframes nbSnake1 {
+  0.00% { transform: translate(268px, 138px); }
+  1.02% { transform: translate(268px, 122px); }
+  2.04% { transform: translate(284px, 122px); }
+  3.06% { transform: translate(300px, 122px); }
+  4.08% { transform: translate(316px, 122px); }
+  5.10% { transform: translate(332px, 122px); }
+  6.12% { transform: translate(348px, 122px); }
+  7.14% { transform: translate(364px, 122px); }
+  8.16% { transform: translate(380px, 122px); }
+  9.18% { transform: translate(396px, 122px); }
+  10.20% { transform: translate(412px, 122px); }
+  11.22% { transform: translate(428px, 122px); }
+  12.24% { transform: translate(444px, 122px); }
+  13.27% { transform: translate(444px, 138px); }
+  14.29% { transform: translate(444px, 154px); }
+  15.31% { transform: translate(444px, 170px); }
+  16.33% { transform: translate(444px, 186px); }
+  17.35% { transform: translate(460px, 186px); }
+  18.37% { transform: translate(476px, 186px); }
+  19.39% { transform: translate(492px, 186px); }
+  20.41% { transform: translate(508px, 186px); }
+  21.43% { transform: translate(524px, 186px); }
+  22.45% { transform: translate(540px, 186px); }
+  23.47% { transform: translate(556px, 186px); }
+  24.49% { transform: translate(556px, 170px); }
+  25.51% { transform: translate(556px, 154px); }
+  26.53% { transform: translate(556px, 138px); }
+  27.55% { transform: translate(572px, 138px); }
+  28.57% { transform: translate(588px, 138px); }
+  29.59% { transform: translate(604px, 138px); }
+  30.61% { transform: translate(620px, 138px); }
+  31.63% { transform: translate(636px, 138px); }
+  32.65% { transform: translate(652px, 138px); }
+  33.67% { transform: translate(668px, 138px); }
+  34.69% { transform: translate(684px, 138px); }
+  35.71% { transform: translate(700px, 138px); }
+  36.73% { transform: translate(716px, 138px); }
+  37.76% { transform: translate(732px, 138px); }
+  38.78% { transform: translate(748px, 138px); }
+  39.80% { transform: translate(748px, 122px); }
+  40.82% { transform: translate(748px, 106px); }
+  41.84% { transform: translate(764px, 106px); }
+  42.86% { transform: translate(780px, 106px); }
+  43.88% { transform: translate(796px, 106px); }
+  44.90% { transform: translate(812px, 106px); }
+  45.92% { transform: translate(828px, 106px); }
+  46.94% { transform: translate(844px, 106px); }
+  47.96% { transform: translate(860px, 106px); }
+  48.98% { transform: translate(860px, 122px); }
+  50.00% { transform: translate(860px, 138px); }
+  51.02% { transform: translate(860px, 154px); }
+  52.04% { transform: translate(844px, 154px); }
+  53.06% { transform: translate(828px, 154px); }
+  54.08% { transform: translate(812px, 154px); }
+  55.10% { transform: translate(796px, 154px); }
+  56.12% { transform: translate(796px, 170px); }
+  57.14% { transform: translate(796px, 186px); }
+  58.16% { transform: translate(796px, 202px); }
+  59.18% { transform: translate(780px, 202px); }
+  60.20% { transform: translate(764px, 202px); }
+  61.22% { transform: translate(748px, 202px); }
+  62.24% { transform: translate(732px, 202px); }
+  63.27% { transform: translate(716px, 202px); }
+  64.29% { transform: translate(700px, 202px); }
+  65.31% { transform: translate(684px, 202px); }
+  66.33% { transform: translate(668px, 202px); }
+  67.35% { transform: translate(652px, 202px); }
+  68.37% { transform: translate(636px, 202px); }
+  69.39% { transform: translate(620px, 202px); }
+  70.41% { transform: translate(620px, 186px); }
+  71.43% { transform: translate(620px, 170px); }
+  72.45% { transform: translate(604px, 170px); }
+  73.47% { transform: translate(588px, 170px); }
+  74.49% { transform: translate(572px, 170px); }
+  75.51% { transform: translate(556px, 170px); }
+  76.53% { transform: translate(540px, 170px); }
+  77.55% { transform: translate(524px, 170px); }
+  78.57% { transform: translate(508px, 170px); }
+  79.59% { transform: translate(492px, 170px); }
+  80.61% { transform: translate(476px, 170px); }
+  81.63% { transform: translate(460px, 170px); }
+  82.65% { transform: translate(444px, 170px); }
+  83.67% { transform: translate(428px, 170px); }
+  84.69% { transform: translate(412px, 170px); }
+  85.71% { transform: translate(396px, 170px); }
+  86.73% { transform: translate(380px, 170px); }
+  87.76% { transform: translate(364px, 170px); }
+  88.78% { transform: translate(364px, 186px); }
+  89.80% { transform: translate(364px, 202px); }
+  90.82% { transform: translate(348px, 202px); }
+  91.84% { transform: translate(332px, 202px); }
+  92.86% { transform: translate(316px, 202px); }
+  93.88% { transform: translate(300px, 202px); }
+  94.90% { transform: translate(284px, 202px); }
+  95.92% { transform: translate(268px, 202px); }
+  96.94% { transform: translate(268px, 186px); }
+  97.96% { transform: translate(268px, 170px); }
+  98.98% { transform: translate(268px, 154px); }
+  100.00% { transform: translate(268px, 138px); }
+}
+.snake-seg-1 { animation: nbSnake1 16s linear infinite; }
+@keyframes nbSnake0 {
+  0.00% { transform: translate(268px, 122px); }
+  1.02% { transform: translate(284px, 122px); }
+  2.04% { transform: translate(300px, 122px); }
+  3.06% { transform: translate(316px, 122px); }
+  4.08% { transform: translate(332px, 122px); }
+  5.10% { transform: translate(348px, 122px); }
+  6.12% { transform: translate(364px, 122px); }
+  7.14% { transform: translate(380px, 122px); }
+  8.16% { transform: translate(396px, 122px); }
+  9.18% { transform: translate(412px, 122px); }
+  10.20% { transform: translate(428px, 122px); }
+  11.22% { transform: translate(444px, 122px); }
+  12.24% { transform: translate(444px, 138px); }
+  13.27% { transform: translate(444px, 154px); }
+  14.29% { transform: translate(444px, 170px); }
+  15.31% { transform: translate(444px, 186px); }
+  16.33% { transform: translate(460px, 186px); }
+  17.35% { transform: translate(476px, 186px); }
+  18.37% { transform: translate(492px, 186px); }
+  19.39% { transform: translate(508px, 186px); }
+  20.41% { transform: translate(524px, 186px); }
+  21.43% { transform: translate(540px, 186px); }
+  22.45% { transform: translate(556px, 186px); }
+  23.47% { transform: translate(556px, 170px); }
+  24.49% { transform: translate(556px, 154px); }
+  25.51% { transform: translate(556px, 138px); }
+  26.53% { transform: translate(572px, 138px); }
+  27.55% { transform: translate(588px, 138px); }
+  28.57% { transform: translate(604px, 138px); }
+  29.59% { transform: translate(620px, 138px); }
+  30.61% { transform: translate(636px, 138px); }
+  31.63% { transform: translate(652px, 138px); }
+  32.65% { transform: translate(668px, 138px); }
+  33.67% { transform: translate(684px, 138px); }
+  34.69% { transform: translate(700px, 138px); }
+  35.71% { transform: translate(716px, 138px); }
+  36.73% { transform: translate(732px, 138px); }
+  37.76% { transform: translate(748px, 138px); }
+  38.78% { transform: translate(748px, 122px); }
+  39.80% { transform: translate(748px, 106px); }
+  40.82% { transform: translate(764px, 106px); }
+  41.84% { transform: translate(780px, 106px); }
+  42.86% { transform: translate(796px, 106px); }
+  43.88% { transform: translate(812px, 106px); }
+  44.90% { transform: translate(828px, 106px); }
+  45.92% { transform: translate(844px, 106px); }
+  46.94% { transform: translate(860px, 106px); }
+  47.96% { transform: translate(860px, 122px); }
+  48.98% { transform: translate(860px, 138px); }
+  50.00% { transform: translate(860px, 154px); }
+  51.02% { transform: translate(844px, 154px); }
+  52.04% { transform: translate(828px, 154px); }
+  53.06% { transform: translate(812px, 154px); }
+  54.08% { transform: translate(796px, 154px); }
+  55.10% { transform: translate(796px, 170px); }
+  56.12% { transform: translate(796px, 186px); }
+  57.14% { transform: translate(796px, 202px); }
+  58.16% { transform: translate(780px, 202px); }
+  59.18% { transform: translate(764px, 202px); }
+  60.20% { transform: translate(748px, 202px); }
+  61.22% { transform: translate(732px, 202px); }
+  62.24% { transform: translate(716px, 202px); }
+  63.27% { transform: translate(700px, 202px); }
+  64.29% { transform: translate(684px, 202px); }
+  65.31% { transform: translate(668px, 202px); }
+  66.33% { transform: translate(652px, 202px); }
+  67.35% { transform: translate(636px, 202px); }
+  68.37% { transform: translate(620px, 202px); }
+  69.39% { transform: translate(620px, 186px); }
+  70.41% { transform: translate(620px, 170px); }
+  71.43% { transform: translate(604px, 170px); }
+  72.45% { transform: translate(588px, 170px); }
+  73.47% { transform: translate(572px, 170px); }
+  74.49% { transform: translate(556px, 170px); }
+  75.51% { transform: translate(540px, 170px); }
+  76.53% { transform: translate(524px, 170px); }
+  77.55% { transform: translate(508px, 170px); }
+  78.57% { transform: translate(492px, 170px); }
+  79.59% { transform: translate(476px, 170px); }
+  80.61% { transform: translate(460px, 170px); }
+  81.63% { transform: translate(444px, 170px); }
+  82.65% { transform: translate(428px, 170px); }
+  83.67% { transform: translate(412px, 170px); }
+  84.69% { transform: translate(396px, 170px); }
+  85.71% { transform: translate(380px, 170px); }
+  86.73% { transform: translate(364px, 170px); }
+  87.76% { transform: translate(364px, 186px); }
+  88.78% { transform: translate(364px, 202px); }
+  89.80% { transform: translate(348px, 202px); }
+  90.82% { transform: translate(332px, 202px); }
+  91.84% { transform: translate(316px, 202px); }
+  92.86% { transform: translate(300px, 202px); }
+  93.88% { transform: translate(284px, 202px); }
+  94.90% { transform: translate(268px, 202px); }
+  95.92% { transform: translate(268px, 186px); }
+  96.94% { transform: translate(268px, 170px); }
+  97.96% { transform: translate(268px, 154px); }
+  98.98% { transform: translate(268px, 138px); }
+  100.00% { transform: translate(268px, 122px); }
+}
+.snake-seg-0 { animation: nbSnake0 16s linear infinite; }
+
+  </style>
+  
+    <rect width="920" height="534" fill="#FFD400"/>
+    
+    <text x="24" y="36" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="900" fill="#0A0A0A" letter-spacing="0.4">05 / 52-WEEK CONTRIBUTION SNAKE (LAST 1 YEAR)</text>
+    <line x1="24" y1="48" x2="896" y2="48" stroke="#0A0A0A" stroke-width="3"/>
+  <rect x="760" y="19" width="139" height="24" rx="0" fill="#0A0A0A"/><rect x="757" y="16" width="139" height="24" rx="0" fill="#0B0B0B" stroke="#0A0A0A" stroke-width="2"/><text x="826.5" y="32" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#FFD400">952 REAL COMMITS</text>
+
+    <rect x="29" y="69" width="872" height="212" rx="0" fill="#0A0A0A"/><rect x="24" y="64" width="872" height="212" rx="0" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3"/>
+    <text x="44" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">JAN</text><text x="124" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">FEB</text><text x="188" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">MAR</text><text x="252" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">APR</text><text x="316" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">MAY</text><text x="396" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">JUN</text><text x="460" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">JUL</text><text x="540" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">AUG</text><text x="604" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">SEP</text><text x="668" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">OCT</text><text x="748" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">NOV</text><text x="812" y="96" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10" font-weight="900" fill="#0A0A0A">DEC</text>
+    <rect x="44" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="44" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="44" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="44" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="44" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="44" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="44" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="60" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="60" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="60" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="60" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="60" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="60" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="60" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="76" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="76" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="76" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="76" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="76" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="76" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="76" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="92" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="92" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="92" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="92" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="92" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="92" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="92" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="108" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="108" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="108" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="108" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="108" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="108" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="108" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="124" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="124" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="124" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="124" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="124" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="124" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="124" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="140" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="140" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="140" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="140" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="140" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="140" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="140" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="156" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="156" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="156" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="156" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="156" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="156" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="156" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="172" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="172" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="172" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="172" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="172" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="172" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="172" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="188" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="188" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="188" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="188" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="188" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="188" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="188" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="204" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="204" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="204" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="204" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="204" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="204" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="204" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="220" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="220" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="220" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="220" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="220" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="220" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="220" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="236" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="236" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="236" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="236" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="236" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="236" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="236" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="252" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="252" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="252" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="252" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="252" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="252" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="252" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="268" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="268" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="268" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="268" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="268" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="268" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="268" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="284" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="284" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="284" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="284" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="284" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="284" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="284" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="300" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="300" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="300" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="300" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="300" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="300" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="300" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="316" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="316" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="316" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="316" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="316" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="316" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="316" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="332" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="332" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="332" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="332" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="332" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="332" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="332" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="348" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="348" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="348" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="348" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="348" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="348" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="348" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="364" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="364" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="364" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="364" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="364" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="364" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="364" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="380" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="380" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="380" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="380" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="380" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="380" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="380" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="396" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="396" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="396" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="396" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="396" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="396" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="396" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="412" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="412" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="412" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="412" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="412" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="412" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="412" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="428" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="428" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="428" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="428" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="428" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="428" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="428" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="444" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="444" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="444" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="444" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="444" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="444" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="444" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="460" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="460" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="460" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="460" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="460" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="460" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="460" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="476" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="476" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="476" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="476" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="476" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="476" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="476" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="492" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="492" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="492" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="492" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="492" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="492" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="492" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="508" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="508" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="508" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="508" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="508" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="508" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="508" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="524" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="524" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="524" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="524" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="524" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="524" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="524" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="540" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="540" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="540" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="540" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="540" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="540" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="540" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="556" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="556" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="556" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="556" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="556" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="556" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="556" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="572" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="572" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="572" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="572" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="572" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="572" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="572" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="588" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="588" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="588" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="588" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="588" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="588" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="588" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="604" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="604" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="604" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="604" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="604" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="604" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="604" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="620" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="620" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="620" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="620" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="620" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="620" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="620" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="636" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="636" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="636" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="636" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="636" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="636" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="636" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="652" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="652" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="652" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="652" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="652" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="652" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="652" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="668" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="668" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="668" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="668" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="668" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="668" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="668" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="684" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="684" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="684" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="684" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="684" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="684" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="684" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="700" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="700" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="700" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="700" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="700" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="700" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="700" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="716" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="716" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="716" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="716" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="716" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="716" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="716" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="732" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="732" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="732" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="732" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="732" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="732" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="732" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="748" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="748" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="748" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="748" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="748" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="748" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="748" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="764" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="764" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="764" y="138" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="764" y="154" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="764" y="170" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="764" y="186" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="764" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="780" y="106" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="780" y="122" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="780" y="138" width="13" height="13" rx="2" fill="#FACC15" stroke="#0A0A0A" stroke-width="1"/><rect x="780" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="780" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="780" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="780" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="796" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="796" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="796" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="796" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="796" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="796" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="796" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="812" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="812" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="812" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="812" y="154" width="13" height="13" rx="2" fill="#FACC15" stroke="#0A0A0A" stroke-width="1"/><rect x="812" y="170" width="13" height="13" rx="2" fill="#FACC15" stroke="#0A0A0A" stroke-width="1"/><rect x="812" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="812" y="202" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="828" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="828" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="828" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="828" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="828" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="828" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="828" y="202" width="13" height="13" rx="2" fill="#FACC15" stroke="#0A0A0A" stroke-width="1"/><rect x="844" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="844" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="844" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="844" y="154" width="13" height="13" rx="2" fill="#111111" stroke="#0A0A0A" stroke-width="1"/><rect x="844" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="844" y="186" width="13" height="13" rx="2" fill="#FB923C" stroke="#0A0A0A" stroke-width="1"/><rect x="844" y="202" width="13" height="13" rx="2" fill="#111111" stroke="#0A0A0A" stroke-width="1"/><rect x="860" y="106" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="860" y="122" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="860" y="138" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="860" y="154" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="860" y="170" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="860" y="186" width="13" height="13" rx="2" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="860" y="202" width="13" height="13" rx="2" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/>
+    
+        <g class="snake-seg-5">
+          <rect x="1" y="1" width="11" height="11" rx="2" fill="#334155" stroke="#0A0A0A" stroke-width="1.4"/>
+        </g>
+      
+        <g class="snake-seg-4">
+          <rect x="1" y="1" width="11" height="11" rx="2" fill="#1F2937" stroke="#0A0A0A" stroke-width="1.4"/>
+        </g>
+      
+        <g class="snake-seg-3">
+          <rect x="0" y="0" width="13" height="13" rx="2" fill="#111111" stroke="#0A0A0A" stroke-width="1.4"/>
+        </g>
+      
+        <g class="snake-seg-2">
+          <rect x="0" y="0" width="13" height="13" rx="2" fill="#A855F7" stroke="#0A0A0A" stroke-width="1.4"/>
+        </g>
+      
+        <g class="snake-seg-1">
+          <rect x="0" y="0" width="13" height="13" rx="2" fill="#38BDF8" stroke="#0A0A0A" stroke-width="1.4"/>
+        </g>
+      
+        <g class="snake-seg-0">
+          <rect x="0" y="0" width="13" height="13" rx="3" fill="#FF4D8D" stroke="#0A0A0A" stroke-width="1.5"/>
+          <circle cx="4.5" cy="4.5" r="1.6" fill="#FFFFFF"/>
+          <circle cx="9" cy="4.5" r="1.6" fill="#FFFFFF"/>
+          <circle cx="4.8" cy="4.5" r="0.8" fill="#0A0A0A"/>
+          <circle cx="9.3" cy="4.5" r="0.8" fill="#0A0A0A"/>
+        </g>
+      
+    <text x="44" y="258" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">MONTH-WISE VIEW  ·  952 COMMITS</text>
+    <text x="732" y="258" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#0A0A0A">LESS</text><rect x="766" y="249" width="11" height="11" rx="1.5" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="1"/><rect x="782" y="249" width="11" height="11" rx="1.5" fill="#FEF08A" stroke="#0A0A0A" stroke-width="1"/><rect x="798" y="249" width="11" height="11" rx="1.5" fill="#FACC15" stroke="#0A0A0A" stroke-width="1"/><rect x="814" y="249" width="11" height="11" rx="1.5" fill="#FB923C" stroke="#0A0A0A" stroke-width="1"/><rect x="830" y="249" width="11" height="11" rx="1.5" fill="#111111" stroke="#0A0A0A" stroke-width="1"/><text x="852" y="258" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#0A0A0A">MORE</text>
+
+    <rect x="29" y="299" width="872" height="222" rx="0" fill="#0A0A0A"/><rect x="24" y="294" width="872" height="222" rx="0" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3"/><text x="42" y="322" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="12.5" font-weight="900" fill="#0A0A0A">MONTH-BY-MONTH CONTRIBUTIONS</text><line x1="42" y1="464" x2="878" y2="464" stroke="#0A0A0A" stroke-width="2.5"/><text x="82.3" y="458" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">0</text><text x="82.3" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">JAN</text><text x="82.3" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">0.0%</text><rect x="130.0" y="460" width="42" height="4" fill="#60A5FA" stroke="#0A0A0A" stroke-width="2"/><text x="151.0" y="454" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">1</text><text x="151.0" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">FEB</text><text x="151.0" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">0.1%</text><text x="219.7" y="458" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">0</text><text x="219.7" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">MAR</text><text x="219.7" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">0.0%</text><rect x="267.3" y="460" width="42" height="4" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/><text x="288.3" y="454" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">7</text><text x="288.3" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">APR</text><text x="288.3" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">0.7%</text><rect x="336.0" y="446" width="42" height="18" fill="#C4B5FD" stroke="#0A0A0A" stroke-width="2"/><text x="357.0" y="440" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">99</text><text x="357.0" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">MAY</text><text x="357.0" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">10.4%</text><rect x="404.7" y="452" width="42" height="12" fill="#FEF08A" stroke="#0A0A0A" stroke-width="2"/><text x="425.7" y="446" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">66</text><text x="425.7" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">JUN</text><text x="425.7" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">6.9%</text><rect x="473.3" y="459" width="42" height="5" fill="#60A5FA" stroke="#0A0A0A" stroke-width="2"/><text x="494.3" y="453" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">29</text><text x="494.3" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">JUL</text><text x="494.3" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">3.0%</text><rect x="542.0" y="460" width="42" height="4" fill="#2DD4BF" stroke="#0A0A0A" stroke-width="2"/><text x="563.0" y="454" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">2</text><text x="563.0" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">AUG</text><text x="563.0" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">0.2%</text><rect x="610.7" y="460" width="42" height="4" fill="#A3E635" stroke="#0A0A0A" stroke-width="2"/><text x="631.7" y="454" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">18</text><text x="631.7" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">SEP</text><text x="631.7" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">1.9%</text><rect x="679.3" y="460" width="42" height="4" fill="#FFD400" stroke="#0A0A0A" stroke-width="2"/><text x="700.3" y="454" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">7</text><text x="700.3" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">OCT</text><text x="700.3" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">0.7%</text><rect x="748.0" y="440" width="42" height="24" fill="#C4B5FD" stroke="#0A0A0A" stroke-width="2"/><text x="769.0" y="434" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">133</text><text x="769.0" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">NOV</text><text x="769.0" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">14.0%</text><rect x="816.7" y="356" width="42" height="108" fill="#FF77A8" stroke="#0A0A0A" stroke-width="2"/><text x="837.7" y="350" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">590</text><text x="837.7" y="482" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#E11D48">DEC</text><text x="837.7" y="498" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#475569">62.0%</text>
+  
+</svg>

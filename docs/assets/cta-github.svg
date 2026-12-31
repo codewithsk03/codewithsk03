@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="68" viewBox="0 0 180 68" role="img">
+  <style>
+    text { font-variant-numeric: tabular-nums; }
+    
+  </style>
+  
+      <rect width="180" height="68" fill="#0B0B0B"/>
+      <rect x="0" y="0" width="180" height="6" fill="#FFD400"/>
+      <rect x="0" y="62" width="180" height="6" fill="#FFD400"/>
+      <rect x="6" y="15" width="158" height="38" fill="#FFD400" stroke="#0A0A0A" stroke-width="2.5"/>
+      <text x="85" y="39" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="900" fill="#0A0A0A" letter-spacing="0.3">GITHUB · @CODEWITHSK03</text>
+    
+</svg>

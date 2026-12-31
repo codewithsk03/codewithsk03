@@ -1,0 +1,235 @@
+{
+  "username": "codewithsk03",
+  "leetcodeUsername": "codewithsk03",
+  "displayName": "Shubham Kumar",
+  "pronouns": "he/him",
+  "status": "Focusing",
+  "bio": "Data Scientist & ML Builder · Predictive Analytics, Big Data, Python, SQL & DSA (C++) · Open to DS/ML Internships.",
+  "location": "India",
+  "email": "shubhamkumar20247@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/shubham-kumar-m08",
+  "linkedinHandle": "in/shubham-kumar-m08",
+  "kaggle": "https://www.kaggle.com/thinkunique",
+  "kaggleHandle": "kaggle.com/thinkunique",
+  "pagesUrl": "https://codewithsk03.github.io/codewithsk03/",
+  "openBadge": "OPEN TO DATA SCIENCE / ML INTERNSHIPS & RESEARCH",
+  "heroHeadline": ["DATA.", "MODELS.", "IMPACT."],
+  "heroSubtitle": "Building predictive ML models, Big Data pipelines, and statistical analytics using Python, SQL, EDA & geospatial AI built to ship.",
+  "tickerItems": [
+    "BIG DATA",
+    "MACHINE LEARNING",
+    "PYTHON · PANDAS · SKLEARN",
+    "SQL & ANALYTICS",
+    "DSA & C++",
+    "@CODEWITHSK03",
+    "DATA SCIENCE"
+  ],
+  "highlights": [
+    { "icon": "trophy", "text": "SIH26162 — GTIS Lead" },
+    { "icon": "chart", "text": "DecodeLabs Analytics Intern" },
+    { "icon": "medal", "text": "Secured 3rd Prize in Ideathon" }
+  ],
+  "mlWorkflow": [
+    { "num": "01", "label": "INGEST (CSV/SQL/API)", "color": "#FF9F1C", "textColor": "#000000" },
+    { "num": "02", "label": "CLEAN & EDA", "color": "#60A5FA", "textColor": "#000000" },
+    { "num": "03", "label": "FEATURE ENG", "color": "#FF6B9D", "textColor": "#000000" },
+    { "num": "04", "label": "MODEL (RF/HGB/SVM)", "color": "#A3E635", "textColor": "#000000" },
+    { "num": "05", "label": "XAI & ANOMALY", "color": "#FF9F1C", "textColor": "#000000" },
+    { "num": "06", "label": "DEPLOY (FASTAPI/UI)", "color": "#FFFFFF", "textColor": "#000000" }
+  ],
+  "featuredRepos": [
+    {
+      "name": "ecommerce-sales-customer-behaviour",
+      "badge": "RETAIL ML",
+      "cardBg": "#60A5FA",
+      "badgeBg": "#FFFFFF",
+      "pinnedAccent": "#FF6B9D",
+      "fallbackDesc": "E-Commerce Sales and Customer Behaviour Analysis using Predictive Analytics and Machine Learning."
+    },
+    {
+      "name": "GTIS",
+      "badge": "GEO AI",
+      "cardBg": "#FF77A8",
+      "badgeBg": "#FFFFFF",
+      "pinnedAccent": "#FFD400",
+      "fallbackDesc": "AI-Based Industrial Fire & Thermal Source Detection Using Satellite Data (RF+HGB, XAI, Offline PWA)."
+    },
+    {
+      "name": "DecodeLabs-Data-Analytics-Internship",
+      "badge": "ANALYTICS",
+      "cardBg": "#FFFDF2",
+      "badgeBg": "#FFD400",
+      "pinnedAccent": "#FF9F1C",
+      "fallbackDesc": "Projects completed during the DecodeLabs Data Analytics Internship using Python, Pandas, Excel, and Data Analytics techniques."
+    },
+    {
+      "name": "predictiveAnalysis",
+      "fallbackRepo": "Smart-Retail-Intelligence",
+      "secondFallbackRepo": "NetRouteX",
+      "badge": "ML LAB",
+      "cardBg": "#FF9F1C",
+      "badgeBg": "#FFFFFF",
+      "pinnedAccent": "#60A5FA",
+      "fallbackDesc": "Smart Retail Intelligence & Predictive Analytics System using Python, Machine Learning and Streamlit."
+    },
+    {
+      "name": "razorpay-recovery-agent",
+      "badge": "AGENTIC AI",
+      "cardBg": "#A3E635",
+      "badgeBg": "#FFFFFF",
+      "pinnedAccent": "#A3E635",
+      "fallbackDesc": "AI-powered payment recovery agent for failed Razorpay payments."
+    },
+    {
+      "name": "Pocketry",
+      "badge": "JAVASCRIPT",
+      "cardBg": "#C4B5FD",
+      "badgeBg": "#FFFFFF",
+      "pinnedAccent": "#C4B5FD",
+      "fallbackDesc": "Privacy-first personal expense tracking PWA + native Android Home Screen Widget APK."
+    }
+  ],
+  "repoSkillMap": {
+    "Leetcode-Problems": "DSA",
+    "NetRouteX": "C++",
+    "Checkora": "C++",
+    "Pocketry": "JavaScript",
+    "Skill_Swap_Platform": "JavaScript",
+    "TechTunes": "JavaScript",
+    "che": "JavaScript",
+    "GTIS": "ML",
+    "ecommerce-sales-customer-behaviour": "ML",
+    "Smart-Retail-Intelligence": "ML",
+    "predictiveAnalysis": "ML",
+    "DataScience_Project": "ML",
+    "Nutrition-Healthy-Survey": "ML",
+    "meme_ai": "ML",
+    "razorpay-recovery-agent": "Python",
+    "DecodeLabs-Data-Analytics-Internship": "Python",
+    "JavaClass": "Java"
+  },
+  "techStackCategories": [
+    {
+      "id": "01",
+      "title": "LANGUAGES",
+      "dotColor": "#3B82F6",
+      "skills": [
+        { "name": "Python", "color": "#60A5FA", "keywords": ["python", ".py"] },
+        { "name": "HTML / CSS", "color": "#FFFFFF", "keywords": ["html", "css"] },
+        { "name": "Java", "color": "#FF9F1C", "keywords": ["java"] },
+        { "name": "JavaScript", "color": "#FFE135", "keywords": ["javascript", ".js"] },
+        { "name": "C++", "color": "#FF6B9D", "keywords": ["c++", "cpp"] },
+        { "name": "SQL", "color": "#38BDF8", "keywords": ["sql", "sqlite", "postgres", "mysql"] },
+        { "name": "TypeScript", "color": "#60A5FA", "keywords": ["typescript", ".ts"] },
+        { "name": "Kotlin", "color": "#C4B5FD", "keywords": ["kotlin", ".kt"] }
+      ]
+    },
+    {
+      "id": "02",
+      "title": "DATA SCIENCE & ML",
+      "dotColor": "#FF6B9D",
+      "skills": [
+        { "name": "Pandas", "color": "#60A5FA", "keywords": ["pandas"] },
+        { "name": "NumPy", "color": "#C4B5FD", "keywords": ["numpy"] },
+        { "name": "Scikit-Learn", "color": "#FF9F1C", "keywords": ["scikit-learn", "sklearn"] },
+        { "name": "SciPy", "color": "#2DD4BF", "keywords": ["scipy"] },
+        { "name": "Statsmodels", "color": "#FFE135", "keywords": ["statsmodels"] },
+        { "name": "Tesseract.js", "color": "#FFFFFF", "keywords": ["tesseract"] },
+        { "name": "IsolationForest", "color": "#FF6B9D", "keywords": ["isolationforest"] },
+        { "name": "RF + HGB", "color": "#A3E635", "keywords": ["randomforest", "histgradientboosting"] },
+        { "name": "XAI", "color": "#FFFFFF", "keywords": ["shap", "xai", "explainable"] }
+      ]
+    },
+    {
+      "id": "03",
+      "title": "ANALYTICS & BIG DATA",
+      "dotColor": "#A3E635",
+      "skills": [
+        { "name": "Excel / openpyxl", "color": "#6EE7B7", "keywords": ["openpyxl", "excel"] },
+        { "name": "EDA & Stats", "color": "#FFFFFF", "keywords": ["eda", "analytics"] },
+        { "name": "GeoPandas", "color": "#A3E635", "keywords": ["geopandas"] },
+        { "name": "PyArrow", "color": "#FF9F1C", "keywords": ["pyarrow", "parquet"] },
+        { "name": "PyProj", "color": "#60A5FA", "keywords": ["pyproj"] },
+        { "name": "Shapely", "color": "#2DD4BF", "keywords": ["shapely"] },
+        { "name": "Uber H3", "color": "#FFE135", "keywords": ["h3"] },
+        { "name": "Big Data", "color": "#FF9F1C", "keywords": ["spark", "pyspark", "big data"] }
+      ]
+    },
+    {
+      "id": "04",
+      "title": "VISUALIZATION & BI",
+      "dotColor": "#FF9F1C",
+      "skills": [
+        { "name": "Jupyter", "color": "#FF9F1C", "keywords": ["jupyter", ".ipynb"] },
+        { "name": "Matplotlib", "color": "#FFE135", "keywords": ["matplotlib"] },
+        { "name": "Recharts", "color": "#2DD4BF", "keywords": ["recharts"] },
+        { "name": "Lucide", "color": "#FFFFFF", "keywords": ["lucide"] },
+        { "name": "Seaborn", "color": "#60A5FA", "keywords": ["seaborn"] },
+        { "name": "Streamlit", "color": "#FF6B9D", "keywords": ["streamlit"] }
+      ]
+    },
+    {
+      "id": "05",
+      "title": "FULL-STACK, APIS & DB",
+      "dotColor": "#FF9F1C",
+      "skills": [
+        { "name": "FastAPI", "color": "#2DD4BF", "keywords": ["fastapi"] },
+        { "name": "Pydantic", "color": "#FF6B9D", "keywords": ["pydantic"] },
+        { "name": "React", "color": "#60A5FA", "keywords": ["react"] },
+        { "name": "Tailwind CSS", "color": "#38BDF8", "keywords": ["tailwindcss", "tailwind"] },
+        { "name": "Uvicorn", "color": "#A3E635", "keywords": ["uvicorn"] },
+        { "name": "Vite", "color": "#C4B5FD", "keywords": ["vite"] },
+        { "name": "Firebase", "color": "#FF9F1C", "keywords": ["firebase"] },
+        { "name": "Next.js", "color": "#FFFFFF", "keywords": ["next", "nextjs"] },
+        { "name": "Node.js", "color": "#A3E635", "keywords": ["node", "express"] },
+        { "name": "SQLAlchemy", "color": "#FF9F1C", "keywords": ["sqlalchemy"] },
+        { "name": "SQLite", "color": "#FFFFFF", "keywords": ["sqlite"] },
+        { "name": "WebAssembly", "color": "#C4B5FD", "keywords": ["wasm", "webassembly"] },
+        { "name": "Axios", "color": "#60A5FA", "keywords": ["axios"] },
+        { "name": "HTML5 Canvas", "color": "#6EE7B7", "keywords": ["canvas"] },
+        { "name": "IndexedDB", "color": "#FF9F1C", "keywords": ["indexeddb"] },
+        { "name": "Inline SVG", "color": "#FFE135", "keywords": ["svg"] },
+        { "name": "Redis", "color": "#FF6B9D", "keywords": ["redis"] },
+        { "name": "Zustand", "color": "#FF9F1C", "keywords": ["zustand"] }
+      ]
+    },
+    {
+      "id": "06",
+      "title": "AI, CLOUD & DEVOPS",
+      "dotColor": "#111111",
+      "skills": [
+        { "name": "REST APIs", "color": "#2DD4BF", "keywords": ["rest", "api"] },
+        { "name": "Gemini API", "color": "#60A5FA", "keywords": ["gemini", "google-genai"] },
+        { "name": "dotenv", "color": "#FFFFFF", "keywords": ["dotenv"] },
+        { "name": "Android SDK", "color": "#A3E635", "keywords": ["android", "gradle"] },
+        { "name": "GitHub Actions", "color": "#A3E635", "keywords": ["actions", "workflow"] },
+        { "name": "Joblib", "color": "#C4B5FD", "keywords": ["joblib"] },
+        { "name": "Netlify", "color": "#2DD4BF", "keywords": ["netlify"] },
+        { "name": "OpenAI API", "color": "#FFFFFF", "keywords": ["openai"] },
+        { "name": "Pytest", "color": "#FFE135", "keywords": ["pytest"] },
+        { "name": "Docker", "color": "#60A5FA", "keywords": ["docker", "dockerfile"] },
+        { "name": "JWT", "color": "#FF6B9D", "keywords": ["jwt", "jsonwebtoken"] },
+        { "name": "Netlify Functions", "color": "#FF9F1C", "keywords": ["netlify/functions"] },
+        { "name": "Razorpay API", "color": "#60A5FA", "keywords": ["razorpay"] }
+      ]
+    }
+  ],
+  "extraAutoDetectSkills": [
+    { "category": "02", "name": "PyTorch", "color": "#FF6B9D", "keywords": ["torch", "pytorch"] },
+    { "category": "02", "name": "TensorFlow", "color": "#FF9F1C", "keywords": ["tensorflow", "keras"] },
+    { "category": "02", "name": "XGBoost", "color": "#A3E635", "keywords": ["xgboost"] },
+    { "category": "02", "name": "LightGBM", "color": "#6EE7B7", "keywords": ["lightgbm"] },
+    { "category": "02", "name": "LangChain", "color": "#2DD4BF", "keywords": ["langchain", "langgraph"] },
+    { "category": "03", "name": "Polars", "color": "#60A5FA", "keywords": ["polars"] },
+    { "category": "03", "name": "DuckDB", "color": "#FFE135", "keywords": ["duckdb"] },
+    { "category": "03", "name": "PySpark", "color": "#FF9F1C", "keywords": ["pyspark"] },
+    { "category": "04", "name": "Plotly", "color": "#C4B5FD", "keywords": ["plotly"] },
+    { "category": "04", "name": "Power BI", "color": "#FFE135", "keywords": ["powerbi", "power bi"] },
+    { "category": "05", "name": "PostgreSQL", "color": "#60A5FA", "keywords": ["postgresql", "psycopg"] },
+    { "category": "05", "name": "MongoDB", "color": "#A3E635", "keywords": ["mongodb", "pymongo", "mongoose"] },
+    { "category": "05", "name": "Django", "color": "#6EE7B7", "keywords": ["django"] },
+    { "category": "06", "name": "AWS", "color": "#FF9F1C", "keywords": ["boto3", "aws"] },
+    { "category": "06", "name": "GCP", "color": "#60A5FA", "keywords": ["google-cloud", "bigquery"] },
+    { "category": "06", "name": "MLflow", "color": "#2DD4BF", "keywords": ["mlflow"] }
+  ]
+}

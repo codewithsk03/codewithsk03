@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="224" viewBox="0 0 460 224" role="img">
+  <style>
+    text { font-variant-numeric: tabular-nums; }
+    
+  </style>
+  
+      <rect width="460" height="224" fill="#FFD400"/>
+      <rect x="30" y="14" width="426" height="200" rx="0" fill="#0A0A0A"/><rect x="24" y="8" width="426" height="200" rx="0" fill="#FFFDF2" stroke="#0A0A0A" stroke-width="3"/>
+
+      <!-- Top Row: Number + Category Badge -->
+      <text x="42" y="42" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="900" fill="#0A0A0A">03</text>
+      <rect x="344" y="22" width="90" height="24" fill="#FFD400" stroke="#0A0A0A" stroke-width="2"/>
+      <text x="389" y="38" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="900" fill="#0A0A0A">ANALYTICS</text>
+
+      <!-- Repo Name -->
+      <text x="42" y="76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="900" fill="#0A0A0A">DecodeLabs-Data-Analytics-Internship</text>
+
+      <!-- Description -->
+      <text x="42" y="102" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A0A0A" opacity="0.9">Projects completed during the DecodeLabs Data</text><text x="42" y="120" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A0A0A" opacity="0.9">Analytics Internship using Python, Pandas, Excel,</text><text x="42" y="138" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A0A0A" opacity="0.9">and Data Analytics techniques.</text>
+
+      <!-- Bottom Meta + OPEN Button -->
+      <line x1="42" y1="162" x2="432" y2="162" stroke="#0A0A0A" stroke-width="1.5" opacity="0.35"/>
+      <text x="42" y="188" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#0A0A0A">Python  ·  ★ 0</text>
+      <rect x="352" y="170" width="82" height="26" fill="#0B0B0B"/>
+      <text x="393" y="187" text-anchor="middle" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11" font-weight="900" fill="#FFFFFF">OPEN ↗</text>
+    
+</svg>

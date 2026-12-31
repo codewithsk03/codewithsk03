@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="446" viewBox="0 0 920 446" role="img">
+  <style>
+    text { font-variant-numeric: tabular-nums; }
+    
+    @keyframes nbMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-760px); }
+    }
+    .marquee-track { animation: nbMarquee 18s linear infinite; }
+  
+  </style>
+  
+    <rect width="920" height="446" fill="#FFD400"/>
+
+    <!-- Top Dark Scrolling Marquee Ticker -->
+    <defs>
+      <clipPath id="tickerClip"><rect x="0" y="0" width="920" height="38"/></clipPath>
+    </defs>
+    <rect x="0" y="0" width="920" height="38" fill="#0B0B0B"/>
+    <line x1="0" y1="38" x2="920" y2="38" stroke="#0A0A0A" stroke-width="3"/>
+    <g clip-path="url(#tickerClip)">
+      <g class="marquee-track">
+        <text x="16" y="24" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="12.5" font-weight="800" fill="#FFD400" letter-spacing="1">★  BIG DATA   ★  MACHINE LEARNING   ★  PYTHON · PANDAS · SKLEARN   ★  SQL &amp; ANALYTICS   ★  DSA &amp; C++   ★  @CODEWITHSK03   ★  DATA SCIENCE   ★  BIG DATA   ★  MACHINE LEARNING   ★  PYTHON · PANDAS · SKLEARN   ★  SQL &amp; ANALYTICS   ★  DSA &amp; C++   ★  @CODEWITHSK03   ★  DATA SCIENCE   ★  BIG DATA   ★  MACHINE LEARNING   ★  PYTHON · PANDAS · SKLEARN   ★  SQL &amp; ANALYTICS   ★  DSA &amp; C++   ★  @CODEWITHSK03   ★  DATA SCIENCE   </text>
+      </g>
+    </g>
+
+    <!-- Open Badge -->
+    <rect x="28" y="62" width="396" height="30" rx="0" fill="#0A0A0A"/><rect x="24" y="58" width="396" height="30" rx="0" fill="#FF77A8" stroke="#0A0A0A" stroke-width="2.5"/>
+    <circle cx="40" cy="73" r="4" fill="#0A0A0A"/>
+    <text x="52" y="77" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11" font-weight="800" fill="#0A0A0A" letter-spacing="0.4">OPEN TO DATA SCIENCE / ML INTERNSHIPS &amp; RESEARCH</text>
+
+    <!-- Giant Headline: DATA. MODELS. IMPACT. -->
+    <text x="24" y="148" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#0A0A0A" letter-spacing="-1">DATA.</text>
+    <text x="24" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#2563EB" letter-spacing="-1">MODELS.</text>
+    <text x="24" y="252" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="54" font-weight="900" fill="#0A0A0A" letter-spacing="-1">IMPACT.</text>
+
+    <!-- Hero Subtitle -->
+    <text x="24" y="280" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0A0A0A">Building predictive ML models, Big Data pipelines, and statistical</text>
+    <text x="24" y="300" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0A0A0A">analytics using Python, SQL, EDA &amp; geospatial AI built to ship.</text>
+
+    <!-- Tilted Lime Stats Card -->
+    <g transform="rotate(1.3 740 166)">
+      <rect x="598" y="66" width="298" height="222" rx="0" fill="#0A0A0A"/><rect x="592" y="60" width="298" height="222" rx="0" fill="#A3E635" stroke="#0A0A0A" stroke-width="3"/>
+      <text x="616" y="136" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="900" fill="#0A0A0A" letter-spacing="-2">952</text>
+      <text x="616" y="160" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="12" font-weight="800" fill="#0A0A0A" letter-spacing="0.6">CONTRIBUTIONS (1Y)</text>
+      <line x1="616" y1="178" x2="866" y2="178" stroke="#0A0A0A" stroke-width="2.5"/>
+      <text x="616" y="232" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900" fill="#0A0A0A">39D</text>
+      <text x="616" y="254" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11" font-weight="800" fill="#0A0A0A">ACTIVE STREAK</text>
+      <text x="760" y="232" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="38" font-weight="900" fill="#0A0A0A">16</text>
+      <text x="760" y="254" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11" font-weight="800" fill="#0A0A0A">PUBLIC REPOS</text>
+    </g>
+
+    <!-- 4 KPI Cards -->
+    <rect x="29" y="329" width="205" height="102" rx="0" fill="#0A0A0A"/><rect x="24" y="324" width="205" height="102" rx="0" fill="#60A5FA" stroke="#0A0A0A" stroke-width="3"/>
+      <text x="38" y="348" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#0A0A0A" letter-spacing="0.4">DS / ML CODE SHARE</text>
+      <text x="38" y="391" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="900" fill="#0A0A0A">70.9%</text>
+      <text x="38" y="413" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#0A0A0A" opacity="0.88">Jupyter + Python</text>
+    <rect x="251" y="329" width="205" height="102" rx="0" fill="#0A0A0A"/><rect x="246" y="324" width="205" height="102" rx="0" fill="#FF77A8" stroke="#0A0A0A" stroke-width="3"/>
+      <text x="260" y="348" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#0A0A0A" letter-spacing="0.4">PEAK DAY (30D)</text>
+      <text x="260" y="391" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="900" fill="#0A0A0A">105</text>
+      <text x="260" y="413" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#0A0A0A" opacity="0.88">12-24</text>
+    <rect x="473" y="329" width="205" height="102" rx="0" fill="#0A0A0A"/><rect x="468" y="324" width="205" height="102" rx="0" fill="#FFFFFF" stroke="#0A0A0A" stroke-width="3"/>
+      <text x="482" y="348" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#0A0A0A" letter-spacing="0.4">ACTIVE STREAK</text>
+      <text x="482" y="391" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="900" fill="#0A0A0A">39D</text>
+      <text x="482" y="413" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#0A0A0A" opacity="0.88">Best: 39D (1Y)</text>
+    <rect x="695" y="329" width="205" height="102" rx="0" fill="#0A0A0A"/><rect x="690" y="324" width="205" height="102" rx="0" fill="#FF9F1C" stroke="#0A0A0A" stroke-width="3"/>
+      <text x="704" y="348" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#0A0A0A" letter-spacing="0.4">PUBLIC TOOLS</text>
+      <text x="704" y="391" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" font-weight="900" fill="#0A0A0A">62+</text>
+      <text x="704" y="413" font-family="'Consolas', 'DejaVu Sans Mono', 'Liberation Mono', ui-monospace, monospace" font-size="11" font-weight="700" fill="#0A0A0A" opacity="0.88">Auto-scanned</text>
+    
+  
+</svg>
