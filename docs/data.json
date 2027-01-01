@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:50:41.201Z",
+  "generatedAt": "2027-01-01T14:40:38.050Z",
   "config": {
     "username": "codewithsk03",
     "displayName": "Shubham Kumar",
@@ -2230,24 +2230,9 @@
     ],
     "thisMonthSkills": [
       {
-        "name": "ML",
-        "count": 0,
-        "pct": 49.7
-      },
-      {
-        "name": "Python",
-        "count": 0,
-        "pct": 20
-      },
-      {
-        "name": "C++",
-        "count": 0,
-        "pct": 15
-      },
-      {
         "name": "JavaScript",
-        "count": 0,
-        "pct": 6.1
+        "count": 1,
+        "pct": 100
       }
     ],
     "last6MonthsSkills": [
@@ -2258,8 +2243,8 @@
       },
       {
         "name": "JavaScript",
-        "count": 229,
-        "pct": 33.4
+        "count": 230,
+        "pct": 33.5
       },
       {
         "name": "C++",
@@ -2745,7 +2730,7 @@
     "acSubmissions": 191,
     "totalSubmissions": 202,
     "acceptanceRate": 94.6,
-    "ranking": 1277648,
+    "ranking": 1278060,
     "streak": 23,
     "activeDays": 46,
     "contestsAttended": 0,
